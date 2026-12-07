@@ -14,9 +14,8 @@ I enjoy solving complex technical challenges and developing reliable, efficient,
 # 🔍 About Me
 
 🎓 **Education**
-- Computer Engineer
-- Electronics and Electrical Engineering Graduate
 - Hive Helsinki - Software Development Program
+- Electronics and Electrical Engineering Graduate
 
 💼 **Areas of Interest**
 - Embedded Systems
