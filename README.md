@@ -1,69 +1,147 @@
-## 👋 Hello, I'm Deivy
-Welcome to my GitHub! I'm an Electronics Engineer and a Software Developer in training at Hive Helsinki.
-I have a strong foundation in C and C++, along with experience in low-level programming, algorithms, and system development. My background in electronics and networking gives me a unique perspective when solving technical challenges.
+# 👋 Hello, I'm Deivy Zurita
 
-I’m passionate about problem-solving, optimization, and building impactful software solutions, and I’m actively seeking internship or trainee opportunities to grow as a developer.
+Computer Engineer with practical experience in Embedded Systems, IoT Development, and Software Engineering.
 
-## 🔍 **About Me**
-🎓 **Education:**  
-- Electronics Engineer  (Graduate from **I.U.T. Dr. Federico Rivero Palacio** (2012 - 2016) in **Electronics and Electrical Engineering**)
-- Student at **Hive Helsinki** 
+I have hands on experience developing embedded applications with ESP32 microcontrollers, implementing communication protocols such as MQTT and TCP/IP, and building software solutions in C and C++. My experience also includes Linux systems, networking, backend development, and system level programming.
 
-💼 **Licenses:**  
-- Professional Electronics Engineer  
-- Certified Electronics Technician  
+I enjoy solving complex technical challenges and developing reliable, efficient, and scalable software that bridges hardware and software.
 
-🌍 **Currently based in:** Finland, seeking opportunities in the tech and engineering industries.
+📍 Based in Finland
 
 ---
 
-## 🛠️ **Technical Skills**
-While I am continuously learning, here’s what I’m currently proficient in:  
+# 🔍 About Me
 
-**Languages:** 
+🎓 **Education**
+- Computer Engineer
+- Electronics and Electrical Engineering Graduate
+- Hive Helsinki - Software Development Program
 
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white).
-![Bash](https://img.shields.io/badge/-Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-**Tools & Frameworks:**  
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![MLX42](https://img.shields.io/badge/MLX42-000000?style=for-the-badge&logo=codeforces&logoColor=white)
-![SFML](https://img.shields.io/badge/SFML-8CC445?style=for-the-badge&logo=sfml&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Fastify](https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white)
-![FullStackOpen](https://img.shields.io/badge/FullStackOpen-000000?style=for-the-badge&logo=react&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-
-
-**Networking & Audiovisual Systems:**  
-- CCNA-level knowledge in **Routing & Switching**, **Structured Cabling**, and **Post-Production Equipment**  
-- Over two years of experience in **audiovisual systems** and **networking**  
-
-**Other Skills:**  
-- Embedded Systems  
-- Debugging and Optimization  
-- System Design  
-
-I thrive on solving complex problems and quickly adapting to new technologies, bringing fresh perspectives to my projects.
+💼 **Areas of Interest**
+- Embedded Systems
+- Firmware Development
+- IoT Solutions
+- Linux Systems
+- Networking
+- Low-Level Programming
 
 ---
 
-## 🌐 **Get in Touch**
--  [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/deivy-zurita-paredes-361ab8156)
+# 🛠 Technical Skills
 
-- [![Email](https://img.shields.io/badge/Email-%23D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:deivylex93@gmail.com)
+### Programming Languages
+- C
+- C++
+- JavaScript
+- TypeScript
+- Bash
 
+### Embedded Systems & Firmware
+- ESP32
+- Microcontroller Programming
+- Embedded Systems
+- Hardware-Software Integration
+- Debugging & Optimization
+
+### IoT & Communication
+- MQTT
+- Publish/Subscribe Architecture
+- Wi-Fi Communication
+- IoT Communication Protocols
+
+### Networking
+- TCP/IP
+- Client-Server Architecture
+- REST APIs
+
+### Linux & Development Tools
+- Linux
+- Docker
+- Git
+- Node.js
 
 ---
 
-## 🎸 **Beyond Coding**
-- **⚽ Football Enthusiast:** Enjoys playing football and being part of a team.  
-- **💃 Bachata Dancer:** Passionate about dancing Bachata and expressing creativity through movement.  
-- **🛠️ Problem Solver:** Loves improving and optimizing systems, whether it’s hardware, software, or day-to-day challenges.  
+# 🚀 Featured Projects
 
-Feel free to explore my projects or connect with me for collaboration opportunities! 🚀
+## 🔹 ESP32 Based IoT Door Access Control System
+**Embedded Systems • IoT • Full Stack**
+
+Designed and developed an IoT-based access control system using an ESP32 microcontroller programmed in C++. Implemented Wi-Fi communication, MQTT messaging, and integration with a Node.js backend. Developed an LED-based simulation to demonstrate real-time door lock and unlock operations.
+
+**Technologies:** C++, ESP32, MQTT, Wi-Fi, TCP/IP, Node.js
+
+🔗 [Project Repository](https://github.com/Deivylex/esp32-access-control)
+
+---
+
+## 🔹 Webserv
+**C++ • Linux • Networking**
+
+Developed a scalable HTTP server in C++ following RFC specifications. Implemented configuration parsing, CGI execution, socket management, and efficient I/O multiplexing using epoll. Focused on performance, scalability, and resource management.
+
+**Technologies:** C++, Linux, epoll, CGI, TCP/IP
+
+🔗 [Project Repository](https://github.com/Deivylex/webserv)
+
+---
+
+## 🔹 Minishell
+**C • Linux • Systems Programming**
+
+Built a Unix shell from scratch in C, implementing process creation, command execution, pipes, redirections, environment variables, and signal handling. Developed a strong understanding of Linux internals and process management.
+
+**Technologies:** C, Linux, Bash Concepts, Processes, Signals
+
+🔗 [Project Repository](https://github.com/Deivylex/Minishell)
+
+---
+
+## 🔹 Cub3D
+**C • Graphics Programming**
+
+Developed a 3D rendering engine using raycasting techniques inspired by Wolfenstein 3D. Implemented texture mapping, player movement, collision detection, and real-time rendering.
+
+**Technologies:** C, MLX42, Raycasting, Graphics Programming
+
+🔗 [Project Repository](https://github.com/Deivylex/Cub3d)
+
+---
+
+## 🔹 Inception
+**Linux • Docker • System Administration**
+
+Designed and deployed a multi-container infrastructure using Docker and Docker Compose. Configured networking, volumes, services, security practices, and containerized application environments.
+
+**Technologies:** Docker, Linux, Nginx, MariaDB, WordPress
+
+🔗 [Project Repository](https://github.com/Deivylex/Inception)
+
+---
+
+# 🌍 Languages
+
+- Spanish (Native)
+- English (Fluent)
+- Finnish (Basic)
+- Italian (Basic)
+
+---
+
+# 📫 Contact
+
+- 📧 deivylex93@gmail.com
+- 💼 [LinkedIn](https://www.linkedin.com/in/deivy-zurita-paredes-361ab8156/)
+- 💻 [GitHub](https://github.com/Deivylex)
+
+---
+
+# ⚡ Interests
+
+- Embedded Systems
+- Electronics
+- IoT Technologies
+- Linux
+- Networking
+- Football
+- Bachata
