@@ -1,4 +1,5 @@
-# 👋 Hello, I'm Deivy Zurita
+# Deivy Zurita
+Junior Embedded Software Engineer
 
 Computer Engineer with practical experience in Embedded Systems, IoT Development, and Software Engineering.
 
